@@ -1,0 +1,12 @@
+import google.generativeai as genai
+ 
+# Configure the API
+genai.configure(api_key="YOUR_GEMINI_API_KEY")
+ 
+# Create a model instance
+model = genai.GenerativeModel('gemini-pro')
+ 
+# Function to get chatbot response
+def get_chatbot_response(user_input):
+    response = model.generate_content(user_input)
+    return response.text

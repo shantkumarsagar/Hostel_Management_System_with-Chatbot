@@ -1,0 +1,1519 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey"
+      ],
+      "responses": [
+        "Hello! How can I assist you with the hostel today?",
+        "Hi there! Need any help regarding your hostel stay?"
+      ]
+    },
+    {
+      "tag": "room_availability",
+      "patterns": [
+        "do you have rooms?",
+        "room availability",
+        "are rooms available?",
+        "hostel rooms available?"
+      ],
+      "responses": [
+        "Yes, we have rooms available for students.",
+        "Rooms are available! Would you like to apply for one?"
+      ]
+    },
+    {
+      "tag": "wifi",
+      "patterns": [
+        "do you have wifi?",
+        "wifi available?",
+        "internet connection?"
+      ],
+      "responses": [
+        "Yes, we provide free WiFi for all hostel residents.",
+        "WiFi is available 24/7 throughout the hostel."
+      ]
+    },
+    {
+      "tag": "food",
+      "patterns": [
+        "is food available?",
+        "meals",
+        "hostel food"
+      ],
+      "responses": [
+        "The hostel provides three meals per day for residents.",
+        "We offer breakfast, lunch, and dinner as part of your stay."
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": [
+        "how much does it cost",
+        "room rates",
+        "hostel fees",
+        "monthly fees"
+      ],
+      "responses": [
+        "Our rates start at $25 per night for shared rooms and $50 for private rooms.",
+        "Hostel fees depend on the room type—shared rooms start at $25/night, private rooms at $50/night."
+      ]
+    },
+    {
+      "tag": "booking",
+      "patterns": [
+        "i want to book a room",
+        "reserve a bed",
+        "make a reservation",
+        "apply for hostel room"
+      ],
+      "responses": [
+        "Sure, I can help you apply for a room. Please provide your preferred dates.",
+        "I'd be happy to assist you with your room application. When do you want to move in?"
+      ]
+    },
+    {
+      "tag": "check_in",
+      "patterns": [
+        "what time is check in",
+        "check in time",
+        "when can i arrive",
+        "arrival time"
+      ],
+      "responses": [
+        "Check-in starts at 2:00 PM on your move-in day.",
+        "You can check in any time after 2 PM on your scheduled arrival."
+      ]
+    },
+    {
+      "tag": "check_out",
+      "patterns": [
+        "what time is check out",
+        "check out time",
+        "when do i have to leave",
+        "departure time"
+      ],
+      "responses": [
+        "Check-out is by 11:00 AM on your move-out day.",
+        "Please check out before 11 AM to allow room preparation for the next resident."
+      ]
+    },
+    {
+      "tag": "facilities",
+      "patterns": [
+        "what facilities do you have",
+        "gym availability",
+        "common areas",
+        "amenities"
+      ],
+      "responses": [
+        "The hostel has a gym, lounge, study room, and rooftop terrace for residents.",
+        "Facilities include a fully equipped gym, game room, and communal kitchen."
+      ]
+    },
+    {
+      "tag": "laundry",
+      "patterns": [
+        "is there a laundry service",
+        "can i wash clothes",
+        "laundry facilities",
+        "washing machine"
+      ],
+      "responses": [
+        "Yes, we have coin-operated washers and dryers available on each floor.",
+        "Laundry machines are accessible 24/7 in the basement laundry room."
+      ]
+    },
+    {
+      "tag": "complaint",
+      "patterns": [
+        "i have a problem",
+        "complaint",
+        "noise issue",
+        "room is dirty"
+      ],
+      "responses": [
+        "I'm sorry to hear that. Could you please provide more details so we can assist you?",
+        "Please let us know the issue and we'll get it resolved as soon as possible."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "how can i reach you",
+        "contact details",
+        "phone number",
+        "email address"
+      ],
+      "responses": [
+        "You can call us at +1 (555) 123-4567 or email hostel@example.com.",
+        "Feel free to contact us at +1 555-1234 or email hostel@example.com."
+      ]
+    },
+    {
+      "tag": "house_rules",
+      "patterns": [
+        "what are the rules",
+        "house rules",
+        "quiet hours",
+        "hostel policy"
+      ],
+      "responses": [
+        "Quiet hours are from 10 PM to 7 AM. No smoking indoors, please.",
+        "Please respect quiet hours after 10 PM and no guests allowed in rooms after midnight."
+      ]
+    },
+    {
+      "tag": "emergency",
+      "patterns": [
+        "emergency contact",
+        "urgent help",
+        "fire alarm",
+        "medical issue"
+      ],
+      "responses": [
+        "In case of emergency, dial 911 immediately. For staff assistance, press the red button in the lobby.",
+        "If there is an emergency, call 911 first and notify the front desk at extension 0."
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": [
+        "how can i pay",
+        "payment options",
+        "credit card",
+        "cash or card"
+      ],
+      "responses": [
+        "We accept cash, Visa, MasterCard, and mobile payments (Apple Pay, Google Pay).",
+        "Payments can be made by cash, credit/debit card, or via PayPal."
+      ]
+    },
+    {
+      "tag": "nearby_attractions",
+      "patterns": [
+        "what is there to do",
+        "nearby attractions",
+        "things to see",
+        "local spots"
+      ],
+      "responses": [
+        "We’re close to the city museum, a riverfront park, and several cafes within walking distance.",
+        "Nearby you’ll find a cinema, art gallery, and a lovely riverside promenade."
+      ]
+    },
+    {
+      "tag": "cancellation_policy",
+      "patterns": [
+        "what is your cancellation policy",
+        "can i cancel my booking",
+        "refund on cancellation",
+        "cancel reservation"
+      ],
+      "responses": [
+        "You can cancel free of charge up to 24 hours before check\u2011in. After that, a one\u2011night fee applies.",
+        "Free cancellations are allowed until one day prior; cancellations within 24 hours incur a fee of one night."
+      ]
+    },
+    {
+      "tag": "deposit",
+      "patterns": [
+        "do i need a deposit",
+        "security deposit",
+        "deposit required",
+        "advance payment"
+      ],
+      "responses": [
+        "We require a refundable security deposit of $50 at check\u2011in.",
+        "A $50 deposit is held on your card and refunded at checkout if there\u2019s no damage."
+      ]
+    },
+    {
+      "tag": "pet_policy",
+      "patterns": [
+        "are pets allowed",
+        "can i bring my dog",
+        "pet friendly",
+        "service animals"
+      ],
+      "responses": [
+        "Sorry, we do not allow pets, except for certified service animals.",
+        "Pets aren\u2019t permitted, but service animals are welcome with prior notice."
+      ]
+    },
+    {
+      "tag": "accessibility",
+      "patterns": [
+        "is it accessible",
+        "wheelchair access",
+        "accessible rooms",
+        "disability access"
+      ],
+      "responses": [
+        "Yes, we have ground\u2011floor rooms and an elevator for wheelchair users.",
+        "Our facility is wheelchair accessible and offers ADA\u2011compliant rooms."
+      ]
+    },
+    {
+      "tag": "security",
+      "patterns": [
+        "is it safe",
+        "security measures",
+        "locks",
+        "cctv"
+      ],
+      "responses": [
+        "We have 24/7 security cameras and electronic keycard access.",
+        "Your safety is our priority\u2014CCTV and staff patrols operate around the clock."
+      ]
+    },
+    {
+      "tag": "lost_and_found",
+      "patterns": [
+        "i lost something",
+        "lost and found",
+        "lost my phone",
+        "misplaced item"
+      ],
+      "responses": [
+        "Please describe the item and where you think you left it; we\u2019ll check our lost and found.",
+        "Let us know what you lost and we\u2019ll see if it\u2019s been turned in at reception."
+      ]
+    },
+    {
+      "tag": "parking",
+      "patterns": [
+        "parking available",
+        "car parking",
+        "parking fee",
+        "where to park"
+      ],
+      "responses": [
+        "We offer limited on\u2011site parking at $10 per day, first\u2011come, first\u2011serve.",
+        "On\u2011site parking is available for $10/day; street parking is free after 6 PM."
+      ]
+    },
+    {
+      "tag": "smoking_policy",
+      "patterns": [
+        "can i smoke",
+        "smoking allowed",
+        "smoking rooms",
+        "smoke"
+      ],
+      "responses": [
+        "This is a non\u2011smoking property; there is a designated smoking area outside.",
+        "Smoking is prohibited indoors; please use the outdoor smoking zone."
+      ]
+    },
+    {
+      "tag": "travel_desk",
+      "patterns": [
+        "can you book tours",
+        "travel desk",
+        "excursions",
+        "tour booking"
+      ],
+      "responses": [
+        "Yes, our travel desk can arrange city tours, bike rentals, and day trips.",
+        "We offer tour booking services at the front desk for museums, hikes, and more."
+      ]
+    },
+    {
+      "tag": "group_booking",
+      "patterns": [
+        "group discount",
+        "book for group",
+        "group reservation",
+        "large group"
+      ],
+      "responses": [
+        "For groups of 5 or more, please contact us directly for special rates.",
+        "We offer group discounts\u2014let us know your group size and dates."
+      ]
+    },
+    {
+      "tag": "special_requests",
+      "patterns": [
+        "extra towels",
+        "late check out",
+        "room with view",
+        "bed near window"
+      ],
+      "responses": [
+        "Let us know your request and we\u2019ll do our best to accommodate.",
+        "We\u2019ll note your preference; while not guaranteed, we\u2019ll try to fulfill it."
+      ]
+    },
+    {
+      "tag": "covid_measures",
+      "patterns": [
+        "covid policy",
+        "health measures",
+        "sanitization",
+        "covid safety"
+      ],
+      "responses": [
+        "We follow enhanced cleaning protocols and provide hand sanitizer stations throughout the property.",
+        "Our rooms are deep\u2011cleaned between stays and common areas are sanitized hourly."
+      ]
+    },
+    {
+      "tag": "early_check_in",
+      "patterns": [
+        "can i check in early",
+        "early check in",
+        "arrive before 2pm",
+        "early arrival"
+      ],
+      "responses": [
+        "Early check\u2011in is subject to availability and costs an extra $10. Let me know your arrival time!",
+        "We can often accommodate early arrivals for a small fee\u2014what time would you like to check in?"
+      ]
+    },
+    {
+      "tag": "luggage_storage",
+      "patterns": [
+        "store my bags",
+        "luggage storage",
+        "leave luggage",
+        "hold my bags"
+      ],
+      "responses": [
+        "We offer complimentary luggage storage before check\u2011in and after check\u2011out.",
+        "Feel free to leave your bags with us at no extra charge\u2014just stop by reception."
+      ]
+    },
+    {
+      "tag": "kitchen_rules",
+      "patterns": [
+        "can i use the kitchen",
+        "kitchen rules",
+        "cook in hostel",
+        "communal kitchen"
+      ],
+      "responses": [
+        "The communal kitchen is open 6\u202fAM\u201311\u202fPM. Please clean up after yourself and label your food.",
+        "You\u2019re welcome to use the kitchen\u2014just wash your dishes and store items in the marked shelves."
+      ]
+    },
+    {
+      "tag": "roommate_preference",
+      "patterns": [
+        "female only dorm",
+        "roommate preference",
+        "mixed dorm",
+        "same gender room"
+      ],
+      "responses": [
+        "We have both mixed and gender\u2011specific dorms. Which would you prefer?",
+        "Let me know if you\u2019d like a female\u2011only or mixed dorm, and I\u2019ll check availability."
+      ]
+    },
+    {
+      "tag": "dorm_options",
+      "patterns": [
+        "family rooms",
+        "private dorm",
+        "single bed dorm",
+        "double bed dorm"
+      ],
+      "responses": [
+        "We offer private rooms, 4\u2011, 6\u2011, and 8\u2011bed dorms, plus family rooms with en\u2011suite baths.",
+        "Our room types include private doubles, single beds in dorms of various sizes, and family suites."
+      ]
+    },
+    {
+      "tag": "ID_requirements",
+      "patterns": [
+        "what ID do you need",
+        "ID requirements",
+        "passport needed",
+        "photo ID"
+      ],
+      "responses": [
+        "We require a valid photo ID (passport or driver\u2019s license) at check\u2011in.",
+        "Please have your passport or national ID ready when you arrive."
+      ]
+    },
+    {
+      "tag": "long_term_stay",
+      "patterns": [
+        "stay for a month",
+        "long term rates",
+        "monthly stay",
+        "extended stay"
+      ],
+      "responses": [
+        "We offer discounted monthly rates\u2014let me know your dates and I\u2019ll get you a quote.",
+        "Extended\u2011stay guests receive 15% off nightly rates. When would you like to start?"
+      ]
+    },
+    {
+      "tag": "cleaning_service",
+      "patterns": [
+        "room cleaning",
+        "housekeeping",
+        "clean my room",
+        "room service cleaning"
+      ],
+      "responses": [
+        "Rooms are cleaned daily between 10\u202fAM and 2\u202fPM. Let us know if you\u2019d like to skip a day.",
+        "Housekeeping runs every morning\u2014please leave your \u2018Clean Room\u2019 card outside your door."
+      ]
+    },
+    {
+      "tag": "ironing_service",
+      "patterns": [
+        "iron clothes",
+        "ironing board",
+        "laundry pressing",
+        "iron service"
+      ],
+      "responses": [
+        "We have irons and boards available\u2014just ask at reception for one.",
+        "Ironing facilities are in the laundry room; you can borrow the iron free of charge."
+      ]
+    },
+    {
+      "tag": "airport_shuttle",
+      "patterns": [
+        "airport shuttle",
+        "transfer from airport",
+        "airport pickup",
+        "shuttle service"
+      ],
+      "responses": [
+        "We offer an airport shuttle for $20 one\u2011way. Would you like to book it?",
+        "Our shuttle runs hourly\u2014let me know your flight details and I\u2019ll reserve your spot."
+      ]
+    },
+    {
+      "tag": "public_transport",
+      "patterns": [
+        "nearest bus stop",
+        "public transport",
+        "how to get downtown",
+        "train station"
+      ],
+      "responses": [
+        "The bus stop is 2 minutes away\u2014take Bus 5 to the city center every 15\u202fminutes.",
+        "The main train station is a 10\u2011minute walk. I can send you directions if you like."
+      ]
+    },
+    {
+      "tag": "spa_hours",
+      "patterns": [
+        "do you have a spa",
+        "spa hours",
+        "wellness center",
+        "spa facility"
+      ],
+      "responses": [
+        "We don’t have a spa, but the lounge area is great for relaxing and socializing."
+      ]
+    },
+    {
+      "tag": "bar_service",
+      "patterns": [
+        "do you have a bar",
+        "bar service",
+        "drinks available",
+        "alcohol"
+      ],
+      "responses": [
+        "There is no Drinking allowed in Hostel."
+      ]
+    },
+    {
+      "tag": "hostel_events",
+      "patterns": [
+        "any events tonight",
+        "hostel activities",
+        "social events",
+        "game night"
+      ],
+      "responses": [
+        "Tonight we\u2019re hosting a pub quiz at 8\u202fPM in the common room. Everyone\u2019s welcome!",
+        "Check our events board\u2014there\u2019s a movie screening at 7\u202fPM and a group dinner at 9\u202fPM."
+      ]
+    },
+    {
+      "tag": "library_access",
+      "patterns": [
+        "do you have a library",
+        "reading room",
+        "book collection",
+        "study materials"
+      ],
+      "responses": [
+        "We have a small library on the second floor, open 24/7 with books and magazines.",
+        "Our reading room is next to reception and has free WiFi and study desks."
+      ]
+    },
+    {
+      "tag": "printing_scanning",
+      "patterns": [
+        "can i print documents",
+        "printing service",
+        "scan documents",
+        "photocopy"
+      ],
+      "responses": [
+        "Yes, we offer printing and scanning at $0.10 per page. Just ask at the front desk.",
+        "Printing and photocopying are available\u2014bring your files on a USB or email them to us."
+      ]
+    },
+    {
+      "tag": "bicycle_rental",
+      "patterns": [
+        "bike rental",
+        "rent a bicycle",
+        "bike hire",
+        "cycle"
+      ],
+      "responses": [
+        "We rent bikes for $15/day. Let me know how many you need and for how long.",
+        "Bicycle rentals are available at the front desk\u2014$10 for 4\u202fhours or $15 for a full day."
+      ]
+    },
+    {
+      "tag": "gaming_room",
+      "patterns": [
+        "is there a game room",
+        "play games",
+        "table tennis",
+        "board games"
+      ],
+      "responses": [
+        "Our game room has table tennis, foosball, and board games\u2014open 24/7.",
+        "Feel free to use the game area on the ground floor; we\u2019ve got plenty of board games and consoles."
+      ]
+    },
+    {
+      "tag": "movie_night",
+      "patterns": [
+        "movie night",
+        "film screening",
+        "watch a movie",
+        "cinema"
+      ],
+      "responses": [
+        "We host a movie night every Friday at 8\u202fPM in the lounge\u2014popcorn provided!",
+        "Friday\u2019s film screening starts at 8\u202fPM. Check the bulletin for this week\u2019s title."
+      ]
+    },
+    {
+      "tag": "study_room_booking",
+      "patterns": [
+        "book study room",
+        "reserve study area",
+        "group study",
+        "study space"
+      ],
+      "responses": [
+        "You can reserve the study room for up to 2\u202fhours at a time via our online portal or at reception.",
+        "Our quiet study room is free to book\u2014just let us know your preferred time slot."
+      ]
+    },
+    {
+      "tag": "language_exchange",
+      "patterns": [
+        "language exchange",
+        "practice languages",
+        "meet locals",
+        "conversation partner"
+      ],
+      "responses": [
+        "We host a language exchange every Tuesday at 6\u202fPM in the common area.",
+        "Join our weekly language meetup\u2014Tuesdays at 6\u202fPM. It\u2019s a great way to practice and make friends!"
+      ]
+    },
+    {
+      "tag": "volunteer_programs",
+      "patterns": [
+        "volunteer opportunities",
+        "help around hostel",
+        "work exchange",
+        "volunteer here"
+      ],
+      "responses": [
+        "We offer work\u2011exchange programs\u2014help with reception or events in exchange for a discount.",
+        "Interested in volunteering? We have shifts available in housekeeping and guest services."
+      ]
+    },
+    {
+      "tag": "maintenance_request",
+      "patterns": [
+        "something is broken",
+        "fix my room",
+        "maintenance",
+        "repair request"
+      ],
+      "responses": [
+        "I\u2019m sorry\u2014please describe the issue and we\u2019ll send maintenance right away.",
+        "Let us know what needs fixing, and we\u2019ll have someone take care of it ASAP."
+      ]
+    },
+    {
+      "tag": "locker_rental",
+      "patterns": [
+        "rent a locker",
+        "secure storage",
+        "locker key",
+        "lockers"
+      ],
+      "responses": [
+        "We have lockers available for $2/day\u2014ask at reception for a key.",
+        "Secure lockers are on each floor; just pay $2/day and we\u2019ll assign you one."
+      ]
+    },
+    {
+      "tag": "wake_up_call",
+      "patterns": [
+        "wake me up",
+        "wake up call",
+        "morning call",
+        "alarm service"
+      ],
+      "responses": [
+        "We offer wake\u2011up calls\u2014what time would you like?",
+        "Sure, what time should we call you in the morning?"
+      ]
+    },
+    {
+      "tag": "postal_service",
+      "patterns": [
+        "mail letters",
+        "send mail",
+        "postal service",
+        "receive packages"
+      ],
+      "responses": [
+        "We can receive packages for you and hold mail at reception.",
+        "Feel free to send mail here; just address it with your name and 'hostel reception'."
+      ]
+    },
+    {
+      "tag": "bike_storage",
+      "patterns": [
+        "bike storage",
+        "where to keep bike",
+        "store my bike",
+        "bicycle parking"
+      ],
+      "responses": [
+        "We have a secure bike storage room\u2014let us know if you'd like access.",
+        "Your bike can be locked in our storage area free of charge."
+      ]
+    },
+    {
+      "tag": "local_sim",
+      "patterns": [
+        "buy SIM card",
+        "local SIM",
+        "cell phone SIM",
+        "mobile data"
+      ],
+      "responses": [
+        "We sell local SIM cards at reception for $10 with 5\u202fGB data.",
+        "Ask at the front desk for a local SIM; we have prepaid options available."
+      ]
+    },
+    {
+      "tag": "atm_nearby",
+      "patterns": [
+        "ATM",
+        "cash machine",
+        "where is ATM",
+        "cash withdrawal"
+      ],
+      "responses": [
+        "The nearest ATM is 3\u202fminutes away on Main Street.",
+        "There\u2019s a bank ATM two blocks down; head left at the corner."
+      ]
+    },
+    {
+      "tag": "electricity_outage",
+      "patterns": [
+        "power cut",
+        "electricity outage",
+        "no power",
+        "lights are out"
+      ],
+      "responses": [
+        "We\u2019re aware of a brief outage; maintenance is on it and power should return soon.",
+        "Sorry for the inconvenience\u2014our team is working to restore electricity ASAP."
+      ]
+    },
+    {
+      "tag": "room_upgrade",
+      "patterns": [
+        "upgrade my room",
+        "room upgrade",
+        "better room",
+        "move rooms"
+      ],
+      "responses": [
+        "We can check availability for an upgrade; there may be an additional fee.",
+        "Let me see if we have a larger room free\u2014upgrades start at $15 extra per night."
+      ]
+    },
+    {
+      "tag": "birthday_arrangements",
+      "patterns": [
+        "birthday celebration",
+        "birthday party",
+        "special occasion",
+        "birthday cake"
+      ],
+      "responses": [
+        "We can arrange a birthday cake and decorations\u2014just let us know the details.",
+        "Happy birthday in advance! We offer celebration packages; would you like more info?"
+      ]
+    },
+    {
+      "tag": "children_policy",
+      "patterns": [
+        "kids allowed",
+        "children stay",
+        "family policy",
+        "child under 12"
+      ],
+      "responses": [
+        "Children under 12 stay free in family rooms; please mention ages when booking.",
+        "We welcome children; family rooms are available\u2014just let us know ages."
+      ]
+    },
+    {
+      "tag": "temperature_control",
+      "patterns": [
+        "air conditioning",
+        "temperature control",
+        "fan in room",
+        "heating"
+      ],
+      "responses": [
+        "Each room has adjustable AC and heating controls\u2014just use the panel by the door.",
+        "You can set your preferred temperature with the thermostat in your room."
+      ]
+    },
+    {
+      "tag": "feedback",
+      "patterns": [
+        "leave feedback",
+        "suggestions",
+        "rate your stay",
+        "comments"
+      ],
+      "responses": [
+        "We\u2019d love your feedback\u2014feel free to fill out our survey or tell us now.",
+        "Your input helps us improve! Would you like to share any comments?"
+      ]
+    },
+    {
+      "tag": "recycling_policy",
+      "patterns": [
+        "recycling",
+        "waste disposal",
+        "trash bins",
+        "garbage separation"
+      ],
+      "responses": [
+        "We have recycling bins for paper, plastic, and glass in the kitchen area.",
+        "Please sort your waste into the labeled bins in the common area."
+      ]
+    },
+    {
+      "tag": "hostel_safety",
+      "patterns": [
+        "are hostels safe",
+        "is it safe to stay",
+        "safety measures",
+        "security in hostel"
+      ],
+      "responses": [
+        "Yes\u2014hostels are just as safe as hotels and offer free secure storage for your belongings."
+      ]
+    },
+    {
+      "tag": "age_policy",
+      "patterns": [
+        "do i need to be a certain age",
+        "age limit",
+        "how old to stay",
+        "minimum age"
+      ],
+      "responses": [
+        "There is no set age limit for staying in hostels, though minors must be accompanied by an adult."
+      ]
+    },
+    {
+      "tag": "reservation_method",
+      "patterns": [
+        "do i have to reserve",
+        "book online or walk in",
+        "reservation required",
+        "walk\u2011in booking"
+      ],
+      "responses": [
+        "We recommend making a reservation to guarantee your spot, but walk\u2011ins are always welcome."
+      ]
+    },
+    {
+      "tag": "hotel_vs_hostel",
+      "patterns": [
+        "what's the difference between hotel and hostel",
+        "hostel vs hotel",
+        "hotel or hostel",
+        "why choose a hostel"
+      ],
+      "responses": [
+        "Hotels offer private rooms and bathrooms, while hostels provide dorm\u2011style accommodation, shared facilities, and a community atmosphere."
+      ]
+    },
+    {
+      "tag": "location_info",
+      "patterns": [
+        "where are you located",
+        "hostel address",
+        "how to get to the hostel",
+        "location"
+      ],
+      "responses": [
+        "We\u2019re located at 123 Traveler\u2019s Lane, just a 5\u2011minute walk from Central Station. Let me know if you need directions!"
+      ]
+    },
+    {
+      "tag": "self_check_in",
+      "patterns": [
+        "self check in",
+        "digital check in",
+        "mobile check in",
+        "keyless entry"
+      ],
+      "responses": [
+        "We offer self check\u2011in via our mobile app\u2014just scan the QR code you\u2019ll receive 24\u202fhours before arrival."
+      ]
+    },
+    {
+      "tag": "after_hours_check_in",
+      "patterns": [
+        "check in after hours",
+        "late arrival",
+        "arrive at midnight",
+        "after hours"
+      ],
+      "responses": [
+        "Our reception is open 24/7, so you can check in anytime, even late at night."
+      ]
+    },
+    {
+      "tag": "fire_exit",
+      "patterns": [
+        "where is the fire exit",
+        "emergency exit",
+        "evacuation plan",
+        "fire escape"
+      ],
+      "responses": [
+        "Emergency exits are clearly marked on each floor\u2014please check the map on your door and follow illuminated signs."
+      ]
+    },
+    {
+      "tag": "coworking_space",
+      "patterns": [
+        "is there a workspace",
+        "coworking area",
+        "work desk",
+        "digital nomad"
+      ],
+      "responses": [
+        "Yes, we have a dedicated coworking space with high\u2011speed internet, power outlets, and comfortable seating."
+      ]
+    },
+    {
+      "tag": "languages_spoken",
+      "patterns": [
+        "do you speak english",
+        "languages spoken",
+        "staff language",
+        "multilingual staff"
+      ],
+      "responses": [
+        "Our staff speak English, Spanish, and French. If you need another language, let us know and we\u2019ll do our best to help."
+      ]
+    },
+    {
+      "tag": "lost_key",
+      "patterns": [
+        "i lost my key",
+        "lost keycard",
+        "key replacement",
+        "lost key"
+      ],
+      "responses": [
+        "Oh no! Please come to reception and we\u2019ll issue you a new keycard right away."
+      ]
+    },
+    {
+      "tag": "hostel_etiquette",
+      "patterns": [
+        "hostel etiquette",
+        "norms",
+        "rules of thumb",
+        "do's and don'ts"
+      ],
+      "responses": [
+        "Please respect personal space, clean up after yourself, and observe quiet hours. Avoid hanging items on bunk ladders."
+      ]
+    },
+    {
+      "tag": "website_info",
+      "patterns": [
+        "what's your website",
+        "website url",
+        "online info",
+        "web address"
+      ],
+      "responses": [
+        "You can find all details and book directly at https://www.examplehostel.com."
+      ]
+    },
+    {
+      "tag": "social_media",
+      "patterns": [
+        "follow you on instagram",
+        "facebook page",
+        "social media",
+        "where can i find you online"
+      ],
+      "responses": [
+        "Connect with us on Instagram @ExampleHostel and like our Facebook page at facebook.com/ExampleHostel!"
+      ]
+    },
+    {
+      "tag": "environmental_policy",
+      "patterns": [
+        "are you eco friendly",
+        "sustainability practices",
+        "green initiatives",
+        "environmental policy"
+      ],
+      "responses": [
+        "We\u2019re committed to sustainability: we use energy\u2011efficient lighting, recycle waste, and encourage towel reuse.",
+        "Our hostel follows green practices\u2014solar heating, recycling bins, and eco\u2011friendly toiletries."
+      ]
+    },
+    {
+      "tag": "dietary_restrictions",
+      "patterns": [
+        "any gluten free options",
+        "vegan meals",
+        "food allergies",
+        "special diet"
+      ],
+      "responses": [
+        "We can accommodate vegan, vegetarian, gluten\u2011free, and other dietary needs\u2014just let us know in advance.",
+        "Please tell us your dietary restrictions and we\u2019ll prepare suitable meal options."
+      ]
+    },
+    {
+      "tag": "referral_program",
+      "patterns": [
+        "refer a friend",
+        "referral discount",
+        "refer and earn",
+        "referral program"
+      ],
+      "responses": [
+        "Refer a friend and you\u2019ll both get 10% off your next stay\u2014ask reception for your referral code.",
+        "Our referral program gives you and your friend a discount\u2014just share your unique link!"
+      ]
+    },
+    {
+      "tag": "newsletter_signup",
+      "patterns": [
+        "join newsletter",
+        "email updates",
+        "subscribe",
+        "mailing list"
+      ],
+      "responses": [
+        "Sign up for our newsletter to get exclusive deals and event updates\u2014what\u2019s your email?",
+        "We send out a monthly newsletter with specials and local tips. Can I add you to the list?"
+      ]
+    },
+    {
+      "tag": "gift_cards",
+      "patterns": [
+        "buy gift card",
+        "gift voucher",
+        "present card",
+        "gift certificate"
+      ],
+      "responses": [
+        "We offer digital gift cards in any amount\u2014let me know how much you\u2019d like to purchase.",
+        "Our gift vouchers make a great present. Would you like one emailed to you or printed?"
+      ]
+    },
+    {
+      "tag": "mobile_app_features",
+      "patterns": [
+        "hostel app",
+        "mobile app features",
+        "app booking",
+        "download your app"
+      ],
+      "responses": [
+        "Our mobile app lets you check in, chat with staff, and unlock your door\u2014available on iOS and Android.",
+        "Download our app to manage your booking, order room service, and get local recommendations."
+      ]
+    },
+    {
+      "tag": "covid_vaccine_policy",
+      "patterns": [
+        "vaccine required",
+        "covid vaccination",
+        "health pass",
+        "vaccine proof"
+      ],
+      "responses": [
+        "We do not currently require proof of vaccination, but we follow all local health guidelines.",
+        "No vaccine proof needed for stays; we maintain enhanced cleaning protocols for your safety."
+      ]
+    },
+    {
+      "tag": "quiet_floor",
+      "patterns": [
+        "quiet floor",
+        "noise free area",
+        "quiet rooms",
+        "silent floor"
+      ],
+      "responses": [
+        "We have a designated quiet floor\u2014no loud music or talking after 10\u202fPM.",
+        "If you\u2019d like extra peace and quiet, ask for a room on our silent floor."
+      ]
+    },
+    {
+      "tag": "luggage_delivery",
+      "patterns": [
+        "send my luggage",
+        "luggage delivery",
+        "bag transfer",
+        "luggage shipping"
+      ],
+      "responses": [
+        "We can arrange to ship your bags to your next destination\u2014rates start at $5 per bag.",
+        "Ask reception about our luggage forwarding service and we\u2019ll handle the rest."
+      ]
+    },
+    {
+      "tag": "translation_service",
+      "patterns": [
+        "need interpreter",
+        "translation help",
+        "language assistance",
+        "translator"
+      ],
+      "responses": [
+        "We can connect you with an interpreter service for a small fee\u2014what language do you need?",
+        "Let us know which language you require and we\u2019ll arrange translation support."
+      ]
+    },
+    {
+    "tag": "room_types",
+    "patterns": [
+      "what types of rooms do you have",
+      "private room or dorm",
+      "room options",
+      "types of beds available"
+    ],
+    "responses": [
+      "We offer dormitory beds, private rooms, and family rooms to suit your needs.",
+      "Choose from shared dorms or private rooms with ensuite bathrooms."
+    ]
+  },
+  {
+    "tag": "check_out_process",
+    "patterns": [
+      "check out time",
+      "how do i check out",
+      "late check out possible",
+      "checkout procedure"
+    ],
+    "responses": [
+      "Check-out is by 11 AM. Just drop your keys at reception when you leave.",
+      "Need a late check-out? Let us know in advance and we’ll try to accommodate you."
+    ]
+  },
+  {
+    "tag": "laundry_services",
+    "patterns": [
+      "do you have laundry facilities",
+      "can i wash clothes here",
+      "laundry service",
+      "washing machine availability"
+    ],
+    "responses": [
+      "We have self-service laundry machines available 24/7 for a small fee.",
+      "Laundry service is available—just drop off your clothes at reception."
+    ]
+  },
+  {
+    "tag": "wifi_information",
+    "patterns": [
+      "is there wifi",
+      "internet access",
+      "wifi password",
+      "free wifi available"
+    ],
+    "responses": [
+      "We provide free high-speed Wi-Fi throughout the hostel.",
+      "Connect to the network named 'HostelGuest'—the password is at the front desk."
+    ]
+  },
+  {
+    "tag": "parking_facilities",
+    "patterns": [
+      "do you have parking",
+      "is parking available",
+      "car park",
+      "parking options"
+    ],
+    "responses": [
+      "We offer limited on-site parking for guests; please reserve in advance.",
+      "Street parking is available nearby—check with reception for details."
+    ]
+  },
+  {
+    "tag": "pet_policy",
+    "patterns": [
+      "can i bring my pet",
+      "pet friendly hostel",
+      "animals allowed",
+      "pets in rooms"
+    ],
+    "responses": [
+      "We’re sorry, but pets are not allowed in the hostel except service animals.",
+      "Service animals are welcome; please inform us ahead of time."
+    ]
+  },
+  {
+    "tag": "group_booking",
+    "patterns": [
+      "booking for a group",
+      "group discounts",
+      "large group reservation",
+      "hostel for team"
+    ],
+    "responses": [
+      "We accommodate group bookings and offer special rates for large groups.",
+      "Contact us for group reservations and discounts."
+    ]
+  },
+  {
+    "tag": "local_attractions",
+    "patterns": [
+      "what to do nearby",
+      "local attractions",
+      "places to visit",
+      "things to do around"
+    ],
+    "responses": [
+      "Check out the city’s top spots like the Old Town, museums, and parks—ask reception for a map.",
+      "We can recommend popular local attractions and hidden gems."
+    ]
+  },
+  {
+    "tag": "payment_methods",
+    "patterns": [
+      "how can i pay",
+      "payment options",
+      "do you accept credit cards",
+      "cash or card"
+    ],
+    "responses": [
+      "We accept cash, credit/debit cards, and mobile payments.",
+      "Feel free to pay by card or cash at check-in or check-out."
+    ]
+  },
+  {
+    "tag": "room_cleaning",
+    "patterns": [
+      "how often are rooms cleaned",
+      "cleaning schedule",
+      "room cleaning service",
+      "housekeeping"
+    ],
+    "responses": [
+      "Rooms are cleaned daily, and common areas are sanitized regularly.",
+      "Let us know if you’d like additional cleaning during your stay."
+    ]
+  },
+  {
+    "tag": "lost_and_found",
+    "patterns": [
+      "lost item",
+      "found something",
+      "lost belongings",
+      "lost and found service"
+    ],
+    "responses": [
+      "If you lost something, please check with reception or describe the item so we can help.",
+      "We keep lost and found items at the front desk—let us know what you’re missing."
+    ]
+  },
+  {
+    "tag": "accessibility_services",
+    "patterns": [
+      "accessible rooms",
+      "disability access",
+      "wheelchair friendly",
+      "accessibility options"
+    ],
+    "responses": [
+      "We offer accessible rooms and facilities—please notify us in advance to accommodate your needs.",
+      "Our hostel is wheelchair friendly with ramps and accessible bathrooms."
+    ]
+  },
+  {
+    "tag": "early_check_in",
+    "patterns": [
+      "can i check in early",
+      "early arrival",
+      "check in before standard time",
+      "early check-in request"
+    ],
+    "responses": [
+      "Early check-in depends on availability; please contact us prior to arrival.",
+      "We try to accommodate early check-ins when possible—just let us know your arrival time."
+    ]
+  },
+  {
+    "tag": "events_and_activities",
+    "patterns": [
+      "events at hostel",
+      "hostel parties",
+      "organized activities",
+      "social events"
+    ],
+    "responses": [
+      "We host weekly social events and tours—check the notice board or ask reception for details.",
+      "Join our game nights, city tours, and other fun activities during your stay!"
+    ]
+  },
+  {
+    "tag": "payment_refunds",
+    "patterns": [
+      "refund policy",
+      "cancel booking refund",
+      "payment cancellation",
+      "booking cancellation"
+    ],
+    "responses": [
+      "Refunds are available if you cancel 48 hours before your booking date.",
+      "Please check our cancellation policy on the website or contact reception for details."
+    ]
+  },
+  {
+    "tag": "storage_facilities",
+    "patterns": [
+      "luggage storage",
+      "store bags",
+      "left luggage",
+      "bag storage"
+    ],
+    "responses": [
+      "We offer free luggage storage before check-in and after check-out.",
+      "Leave your bags safely at reception while you explore the city."
+    ]
+  },
+  {
+    "tag": "payment_receipts",
+    "patterns": [
+      "get receipt",
+      "payment proof",
+      "invoice for stay",
+      "booking receipt"
+    ],
+    "responses": [
+      "Receipts are provided at check-out or upon request.",
+      "We can email you a detailed invoice for your stay—just ask at reception."
+    ]
+  },
+  {
+    "tag": "room_facilities",
+    "patterns": [
+      "what's in the room",
+      "room amenities",
+      "facilities in rooms",
+      "room equipment"
+    ],
+    "responses": [
+      "Rooms come with lockers, reading lights, power outlets, and free Wi-Fi.",
+      "Private rooms include a desk, bed linens, and access to shared bathrooms."
+    ]
+  },
+  {
+    "tag": "emergency_contacts",
+    "patterns": [
+      "emergency number",
+      "contact in emergency",
+      "urgent help",
+      "hostel emergency"
+    ],
+    "responses": [
+      "In case of emergency, dial 911 or contact reception immediately.",
+      "Reception staff are available 24/7 for urgent assistance."
+    ]
+  },
+  {
+    "tag": "guest_reviews",
+    "patterns": [
+      "read reviews",
+      "guest feedback",
+      "customer testimonials",
+      "reviews about hostel"
+    ],
+    "responses": [
+      "You can read guest reviews on our website and popular travel platforms.",
+      "Check out what past guests say about us on TripAdvisor and Google Reviews."
+    ]
+  },
+  {
+    "tag": "lost_and_found",
+    "patterns": [
+      "lost item",
+      "found something",
+      "lost belongings",
+      "lost and found service"
+    ],
+    "responses": [
+      "If you lost something, please check with reception or describe the item so we can help.",
+      "We keep lost and found items at the front desk—let us know what you’re missing."
+    ]
+  },
+  {
+    "tag": "accessibility_services",
+    "patterns": [
+      "accessible rooms",
+      "disability access",
+      "wheelchair friendly",
+      "accessibility options"
+    ],
+    "responses": [
+      "We offer accessible rooms and facilities—please notify us in advance to accommodate your needs.",
+      "Our hostel is wheelchair friendly with ramps and accessible bathrooms."
+    ]
+  },
+  {
+    "tag": "early_check_in",
+    "patterns": [
+      "can i check in early",
+      "early arrival",
+      "check in before standard time",
+      "early check-in request"
+    ],
+    "responses": [
+      "Early check-in depends on availability; please contact us prior to arrival.",
+      "We try to accommodate early check-ins when possible—just let us know your arrival time."
+    ]
+  },
+  {
+    "tag": "events_and_activities",
+    "patterns": [
+      "events at hostel",
+      "hostel parties",
+      "organized activities",
+      "social events"
+    ],
+    "responses": [
+      "We host weekly social events and tours—check the notice board or ask reception for details.",
+      "Join our game nights, city tours, and other fun activities during your stay!"
+    ]
+  },
+  {
+    "tag": "payment_refunds",
+    "patterns": [
+      "refund policy",
+      "cancel booking refund",
+      "payment cancellation",
+      "booking cancellation"
+    ],
+    "responses": [
+      "Refunds are available if you cancel 48 hours before your booking date.",
+      "Please check our cancellation policy on the website or contact reception for details."
+    ]
+  },
+  {
+    "tag": "storage_facilities",
+    "patterns": [
+      "luggage storage",
+      "store bags",
+      "left luggage",
+      "bag storage"
+    ],
+    "responses": [
+      "We offer free luggage storage before check-in and after check-out.",
+      "Leave your bags safely at reception while you explore the city."
+    ]
+  },
+  {
+    "tag": "payment_receipts",
+    "patterns": [
+      "get receipt",
+      "payment proof",
+      "invoice for stay",
+      "booking receipt"
+    ],
+    "responses": [
+      "Receipts are provided at check-out or upon request.",
+      "We can email you a detailed invoice for your stay—just ask at reception."
+    ]
+  },
+  {
+    "tag": "room_facilities",
+    "patterns": [
+      "what's in the room",
+      "room amenities",
+      "facilities in rooms",
+      "room equipment"
+    ],
+    "responses": [
+      "Rooms come with lockers, reading lights, power outlets, and free Wi-Fi.",
+      "Private rooms include a desk, bed linens, and access to shared bathrooms."
+    ]
+  },
+  {
+    "tag": "emergency_contacts",
+    "patterns": [
+      "emergency number",
+      "contact in emergency",
+      "urgent help",
+      "hostel emergency"
+    ],
+    "responses": [
+      "In case of emergency, dial 911 or contact reception immediately.",
+      "Reception staff are available 24/7 for urgent assistance."
+    ]
+  },
+  {
+    "tag": "guest_reviews",
+    "patterns": [
+      "read reviews",
+      "guest feedback",
+      "customer testimonials",
+      "reviews about hostel"
+    ],
+    "responses": [
+      "You can read guest reviews on our website and popular travel platforms.",
+      "Check out what past guests say about us on TripAdvisor and Google Reviews."
+    ]
+  }
+  ]
+}
